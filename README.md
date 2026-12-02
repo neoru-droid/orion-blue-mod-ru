@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/orion-blue/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo)
+[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/orion-blue/) · [Boosty (EN/RU)](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c)
 
 # Orion Blue - Captain's Log Mod Menu & Cheat Engine Table (.CT)
 
@@ -24,7 +24,7 @@ VirusTotal: [OrionBlue-Trainer-RU-v1.0.zip - 7/67](https://www.virustotal.com/gu
 ## Links
 
 - [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/orion-blue/)
-- [Boosty (downloads & early access)](https://boosty.to/cd_tixo)
+- [Boosty (downloads & early access)](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c)
 - [Telegram @neoru_droid (Steam patch fixes)](https://t.me/neoru_droid)
 - [All games catalog](https://neoru-droid.github.io/en/)
 <!-- NEORU_EN_END -->
@@ -43,7 +43,7 @@ VirusTotal: [OrionBlue-Trainer-RU-v1.0.zip - 7/67](https://www.virustotal.com/gu
 
 - **Бесплатная версия Day-0 Lite, таблица `.CT` и стартовый сейв:** [GitHub Releases v1.0.0](https://github.com/neoru-droid/orion-blue-mod-ru/releases/tag/v1.0.0) · [Открытый пост Boosty](https://boosty.to/cd_tixo/posts/0ac8d3a6-c8c0-40d0-97d2-d3a4dd0951ec)
 - **Страница игры с видео-демо и всеми ссылками:** [neoru-droid.github.io/games/orion-blue/](https://neoru-droid.github.io/games/orion-blue/)
-- **Полная версия «Бортовой журнал Ориона» (ранний доступ до 16 декабря, 120 / 150 ₽, затем откроется всем):** [Boosty](https://boosty.to/cd_tixo)
+- **Полная версия «Бортовой журнал Ориона» (ранний доступ до 16 декабря, 120 / 150 ₽, затем откроется всем):** [Boosty](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c)
 - **Фиксы под патчи Steam и новые релизы:** [Telegram @neoru_droid](https://t.me/neoru_droid)
 
 ## Что входит в набор
