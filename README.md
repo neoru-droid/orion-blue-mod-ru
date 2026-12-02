@@ -41,7 +41,7 @@ VirusTotal: [OrionBlue-Trainer-RU-v1.0.zip - 7/67](https://www.virustotal.com/gu
 
 ## Скачать
 
-- **Бесплатная версия Day-0 Lite, таблица `.CT` и стартовый сейв:** [GitHub Releases v1.0.0](https://github.com/neoru-droid/orion-blue-mod-ru/releases/tag/v1.0.0) · [Открытый пост Boosty](https://boosty.to/cd_tixo)
+- **Бесплатная версия Day-0 Lite, таблица `.CT` и стартовый сейв:** [GitHub Releases v1.0.0](https://github.com/neoru-droid/orion-blue-mod-ru/releases/tag/v1.0.0) · [Открытый пост Boosty](https://boosty.to/cd_tixo/posts/0ac8d3a6-c8c0-40d0-97d2-d3a4dd0951ec)
 - **Страница игры с видео-демо и всеми ссылками:** [neoru-droid.github.io/games/orion-blue/](https://neoru-droid.github.io/games/orion-blue/)
 - **Полная версия «Бортовой журнал Ориона» (ранний доступ до 16 декабря, 120 / 150 ₽, затем откроется всем):** [Boosty](https://boosty.to/cd_tixo)
 - **Фиксы под патчи Steam и новые релизы:** [Telegram @neoru_droid](https://t.me/neoru_droid)
