@@ -1,5 +1,5 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#ru) · [English Showcase](https://neoru-droid.github.io/en/games/orion-blue/) · [GitHub Releases](https://github.com/neoru-droid/orion-blue-mod-ru/releases)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/orion-blue/) · [GitHub Releases](https://github.com/neoru-droid/orion-blue-mod-ru/releases)
 
 # Orion Blue - Captain's Log Mod Menu & Cheat Engine Table (.CT)
 
@@ -32,7 +32,7 @@ VirusTotal: [OrionBlue-CaptainsLog-Nexus-v1.1.zip - 0/67](https://www.virustotal
 
 ---
 
-<a id="ru"></a>
+<a id="user-content-ru"></a>
 
 # Orion Blue - «Бортовой журнал Ориона» (v1.1)
 
