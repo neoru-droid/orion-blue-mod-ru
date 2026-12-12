@@ -1,11 +1,11 @@
 <!-- NEORU_EN_START -->
-[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.github.io/en/games/orion-blue/)
+[Русский ↓](#user-content-ru) · [English Showcase](https://neoru-droid.com/en/games/orion-blue/)
 
 # Orion Blue - Captain's Log Mod Menu & Cheat Engine Table (.CT)
 
 Orion Captain's Log v1.1 for Orion Blue (Steam Build 27062545): no line snap, 847-item & 30-fish spawner, live 14-villager favorite gifts guide, fleet unlocks, time control, .CT table, and Day-1 starter save.
 
-**[Video demo, screenshots & download on the Showcase](https://neoru-droid.github.io/en/games/orion-blue/)**
+**[Video demo, screenshots & download on the Showcase](https://neoru-droid.com/en/games/orion-blue/)**
 
 Mirror: [GitHub Releases](https://github.com/neoru-droid/orion-blue-mod-ru/releases/latest) · Optional support & patch alerts: [Boosty](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c)
 
@@ -30,8 +30,8 @@ VirusTotal: [OrionBlue-CaptainsLog-Nexus-v1.1.zip - 0/67](https://www.virustotal
 ## Links
 
 - [GitHub Releases](https://github.com/neoru-droid/orion-blue-mod-ru/releases)
-- [English Showcase (demo & screenshots)](https://neoru-droid.github.io/en/games/orion-blue/)
-- [All games catalog](https://neoru-droid.github.io/en/)
+- [English Showcase (demo & screenshots)](https://neoru-droid.com/en/games/orion-blue/)
+- [All games catalog](https://neoru-droid.com/en/)
 <!-- NEORU_EN_END -->
 
 ---
@@ -42,7 +42,7 @@ VirusTotal: [OrionBlue-CaptainsLog-Nexus-v1.1.zip - 0/67](https://www.virustotal
 
 «Бортовой журнал Ориона» `v1.1` для **Orion Blue** (Steam Build `27062545`, Windows и Steam Deck / Linux, переключатель `RU / EN` в шапке окна): рыбалка без обрыва, живой каталог 847 предметов и 30 рыб, шпаргалка любимых подарков всех 14 жителей с выдачей в 1 клик, флот, управление временем, таблица Cheat Engine и стартовое сохранение.
 
-**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.github.io/games/orion-blue/)**
+**[Видео-демо, скриншоты и файлы на витрине](https://neoru-droid.com/games/orion-blue/)**
 
 Зеркало: [GitHub Releases](https://github.com/neoru-droid/orion-blue-mod-ru/releases/latest) · Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
@@ -50,7 +50,7 @@ VirusTotal: [OrionBlue-CaptainsLog-Nexus-v1.1.zip - 0/67](https://www.virustotal
 
 ## Скачать
 
-- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.github.io/games/orion-blue/)**
+- **[Видео-демо, инструкция и файлы на витрине](https://neoru-droid.com/games/orion-blue/)**
 - Зеркало архивов: [GitHub Releases](https://github.com/neoru-droid/orion-blue-mod-ru/releases/latest)
 - Обновления и поддержка: [Boosty](https://boosty.to/cd_tixo/posts/ad442812-8987-4198-af5e-2f5c529e1e7c) · [Telegram @neoru_droid](https://t.me/neoru_droid)
 
